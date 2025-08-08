@@ -1,0 +1,111 @@
+/* Основные стили */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #fff;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Стили для шапки */
+header {
+    background-color: #9b0000;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #ff4d4d;
+}
+
+/* Стили для основной части */
+main {
+    flex: 1;
+    padding: 20px;
+    background-color: #330000;
+}
+
+.servers h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.server {
+    background-color: #660000;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.server h3 {
+    font-size: 22px;
+}
+
+.server p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.play-btn {
+    background-color: #ff4d4d;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.play-btn:hover {
+    background-color: #ff1a1a;
+}
+
+/* Стили для подвала */
+footer {
+    background-color: #9b0000;
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+footer p {
+    font-size: 16px;
+}
+
+/* Мобильные стили */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
